@@ -1,7 +1,6 @@
 # Hi, I'm Jairo 👋
 
 Senior SDET / QA Automation Engineer with 10+ years of experience, based in Buenos Aires, Argentina.
-Currently at **Telecom Argentina**, working on test automation for **Flow**, its streaming platform.
 
 I build test automation that teams can trust: mobile, web and API, from the framework to the CI pipeline.
 
@@ -12,7 +11,7 @@ I build test automation that teams can trust: mobile, web and API, from the fram
 - **Learning now:** testing and evaluating LLM-based features
 
 ### Experience
-Streaming (OTT), fintech and online travel, across 5 companies, Despegar and Ualá among them.
+10+ years in streaming (OTT), fintech and online travel, at companies like Telecom Argentina, Despegar and Ualá.
 
 ### Featured projects
 
