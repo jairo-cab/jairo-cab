@@ -13,8 +13,5 @@ I build test automation that teams can trust: mobile, web and API, from the fram
 ### Experience
 10+ years in streaming (OTT), fintech and online travel, at companies like Telecom Argentina, Despegar and Ualá.
 
-### Featured projects
-
-
 ### Contact
 📫 [LinkedIn](https://www.linkedin.com/in/jairo-cardozo)
